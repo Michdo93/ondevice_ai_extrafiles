@@ -3,3 +3,4 @@ Unit2/Datasets/* filter=lfs diff=lfs merge=lfs -text
 Unit2/Hardware_setup/* filter=lfs diff=lfs merge=lfs -text
 Unit3/* filter=lfs diff=lfs merge=lfs -text
 Unit3/** filter=lfs diff=lfs merge=lfs -text
+Unit4/* filter=lfs diff=lfs merge=lfs -text
