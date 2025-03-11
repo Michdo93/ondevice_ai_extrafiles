@@ -4,3 +4,4 @@ Unit2/Hardware_setup/* filter=lfs diff=lfs merge=lfs -text
 Unit3/* filter=lfs diff=lfs merge=lfs -text
 Unit3/** filter=lfs diff=lfs merge=lfs -text
 Unit4/* filter=lfs diff=lfs merge=lfs -text
+DemoDatasets/DeepSeek-R1-ft-agent-Q4_K_M.gguf filter=lfs diff=lfs merge=lfs -text
