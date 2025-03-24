@@ -6,3 +6,4 @@ Unit3/** filter=lfs diff=lfs merge=lfs -text
 Unit4/* filter=lfs diff=lfs merge=lfs -text
 DemoDatasets/DeepSeek-R1-ft-agent-Q4_K_M.gguf filter=lfs diff=lfs merge=lfs -text
 Unit2/* filter=lfs diff=lfs merge=lfs -text
+Unit4/AI_Agent/Models/* filter=lfs diff=lfs merge=lfs -text
