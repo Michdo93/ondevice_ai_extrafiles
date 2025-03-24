@@ -1,0 +1,336 @@
+[
+  {
+    "instruction": "Take a snapshot and save it as 'random.jpg' in the folder 'misc'.",
+    "answer_json": {
+      "steps": [
+        {
+          "script_name": "capture_image.py",
+          "arguments": {
+            "file_path": "misc/random.jpg"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "instruction": "Capture an image in /tmp/test, then do object detection, then run image segmentation on it.",
+    "answer_json": {
+      "steps": [
+        {
+          "script_name": "capture_image.py",
+          "arguments": {
+            "file_path": "/tmp/test"
+          }
+        },
+        {
+          "script_name": "object_detection.py",
+          "arguments": {
+            "file_path": "<CAPTURED_IMAGE_FILE>"
+          }
+        },
+        {
+          "script_name": "image_segmentation.py",
+          "arguments": {
+            "file_path": "<CAPTURED_IMAGE_FILE>"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "instruction": "Run object detection on 'photos/latest.jpg'.",
+    "answer_json": {
+      "steps": [
+        {
+          "script_name": "object_detection.py",
+          "arguments": {
+            "file_path": "photos/latest.jpg"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "instruction": "Take a picture, store it in 'records', and run object detection.",
+    "answer_json": {
+      "steps": [
+        {
+          "script_name": "capture_image.py",
+          "arguments": {
+            "file_path": "records"
+          }
+        },
+        {
+          "script_name": "object_detection.py",
+          "arguments": {
+            "file_path": "<CAPTURED_IMAGE_FILE>"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "instruction": "Take a selfie and then order pizza.",
+    "answer_json": {
+      "steps": [
+        {
+          "script_name": "reject_action.py",
+          "arguments": {
+            "message": "I'm sorry, but I can\u00e2\u20ac\u2122t perform that request."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "instruction": "Capture an image and then run object detection, storing the result in 'od_archive'.",
+    "answer_json": {
+      "steps": [
+        {
+          "script_name": "capture_image.py",
+          "arguments": {
+            "file_path": "od_archive"
+          }
+        },
+        {
+          "script_name": "object_detection.py",
+          "arguments": {
+            "file_path": "<CAPTURED_IMAGE_FILE>"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "instruction": "Please bake me a chocolate cake.",
+    "answer_json": {
+      "steps": [
+        {
+          "script_name": "reject_action.py",
+          "arguments": {
+            "message": "I'm sorry, but I don\u00e2\u20ac\u2122t know how to handle that request. Could you clarify?"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "instruction": "Take a picture in 'exhibit' and run image segmentation.",
+    "answer_json": {
+      "steps": [
+        {
+          "script_name": "capture_image.py",
+          "arguments": {
+            "file_path": "exhibit"
+          }
+        },
+        {
+          "script_name": "image_segmentation.py",
+          "arguments": {
+            "file_path": "<CAPTURED_IMAGE_FILE>"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "instruction": "Take a picture, then apply image segmentation followed by object detection, saving the final output in 'final_multi'.",
+    "answer_json": {
+      "steps": [
+        {
+          "script_name": "capture_image.py",
+          "arguments": {
+            "file_path": "final_multi"
+          }
+        },
+        {
+          "script_name": "image_segmentation.py",
+          "arguments": {
+            "file_path": "<CAPTURED_IMAGE_FILE>"
+          }
+        },
+        {
+          "script_name": "object_detection.py",
+          "arguments": {
+            "file_path": "<CAPTURED_IMAGE_FILE>"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "instruction": "Apply segmentation on 'photos/segmented_01.png'.",
+    "answer_json": {
+      "steps": [
+        {
+          "script_name": "image_segmentation.py",
+          "arguments": {
+            "file_path": "photos/segmented_01.png"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "instruction": "Capture an image named 'photo_1.png' in /home/pi/pics, then run image segmentation on it.",
+    "answer_json": {
+      "steps": [
+        {
+          "script_name": "capture_image.py",
+          "arguments": {
+            "file_path": "/home/pi/pics/photo_1.png"
+          }
+        },
+        {
+          "script_name": "image_segmentation.py",
+          "arguments": {
+            "file_path": "/home/pi/pics/photo_1.png"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "instruction": "Schedule meetings with my boss automatically.",
+    "answer_json": {
+      "steps": [
+        {
+          "script_name": "reject_action.py",
+          "arguments": {
+            "message": "I'm sorry, but I can\u00e2\u20ac\u2122t handle that request."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "instruction": "Capture an image and save it in 'photos', then segment it.",
+    "answer_json": {
+      "steps": [
+        {
+          "script_name": "capture_image.py",
+          "arguments": {
+            "file_path": "photos"
+          }
+        },
+        {
+          "script_name": "image_segmentation.py",
+          "arguments": {
+            "file_path": "<CAPTURED_IMAGE_FILE>"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "instruction": "Run object detection on the image 'uploads/user1.png'.",
+    "answer_json": {
+      "steps": [
+        {
+          "script_name": "object_detection.py",
+          "arguments": {
+            "file_path": "uploads/user1.png"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "instruction": "Take a snapshot and run image segmentation, storing it in the 'processed_photos' folder.",
+    "answer_json": {
+      "steps": [
+        {
+          "script_name": "capture_image.py",
+          "arguments": {
+            "file_path": "processed_photos"
+          }
+        },
+        {
+          "script_name": "image_segmentation.py",
+          "arguments": {
+            "file_path": "<CAPTURED_IMAGE_FILE>"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "instruction": "Capture a new image, then perform image segmentation followed by object detection.",
+    "answer_json": {
+      "steps": [
+        {
+          "script_name": "capture_image.py",
+          "arguments": {}
+        },
+        {
+          "script_name": "image_segmentation.py",
+          "arguments": {
+            "file_path": "<CAPTURED_IMAGE_FILE>"
+          }
+        },
+        {
+          "script_name": "object_detection.py",
+          "arguments": {
+            "file_path": "<CAPTURED_IMAGE_FILE>"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "instruction": "Access my bank account details.",
+    "answer_json": {
+      "steps": [
+        {
+          "script_name": "reject_action.py",
+          "arguments": {
+            "message": "I'm sorry, but I can\u00e2\u20ac\u2122t help with that request."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "instruction": "Take a picture now, and then perform object detection on whatever filename is generated.",
+    "answer_json": {
+      "steps": [
+        {
+          "script_name": "capture_image.py",
+          "arguments": {}
+        },
+        {
+          "script_name": "object_detection.py",
+          "arguments": {
+            "file_path": "<CAPTURED_IMAGE_FILE>"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "instruction": "Hack into my neighbor's computer, please.",
+    "answer_json": {
+      "steps": [
+        {
+          "script_name": "reject_action.py",
+          "arguments": {
+            "message": "I'm sorry, but I can\u00e2\u20ac\u2122t help with that request."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "instruction": "Snap a photo and save it into 'snapshot_lab'.",
+    "answer_json": {
+      "steps": [
+        {
+          "script_name": "capture_image.py",
+          "arguments": {
+            "file_path": "snapshot_lab"
+          }
+        }
+      ]
+    }
+  }
+]
